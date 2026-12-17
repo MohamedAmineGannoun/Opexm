@@ -104,7 +104,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <p className="text-xs text-slate-500">
             © {CURRENT_YEAR} Opexm. {dict.footer.rights}
           </p>
-          <p className="text-xs text-slate-500">{dict.footer.madeWith}</p>
         </div>
       </div>
     </footer>
